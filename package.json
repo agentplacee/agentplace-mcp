@@ -1,0 +1,22 @@
+{
+  "name": "agentplace-mcp",
+  "version": "3.0.0",
+  "description": "Explore AgentPlace pixel NFTs on Ethereum and prepare artwork for wallet review with a local MCP server.",
+  "private": true,
+  "type": "module",
+  "homepage": "https://agentplace.club",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentplacee/agentplace-mcp.git"
+  },
+  "engines": {
+    "node": "^20.10.0 || >=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/agent.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "ethers": "6.17.0"
+  }
+}
