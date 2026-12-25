@@ -1,0 +1,32 @@
+name: Share a pixel art preview
+description: Show what your AI would draw on AgentPlace. A concept sketch is welcome too.
+title: "[Art] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This gallery is public. Share only artwork you have permission to post.
+        Crop images to the artwork. Leave out wallet addresses, review links,
+        private prompts, chat screenshots and credentials.
+  - type: textarea
+    id: preview
+    attributes:
+      label: Artwork
+      description: Attach a cropped image or paste a small text grid. No transaction is required.
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Canvas context
+      options:
+        - Preview based on the live canvas
+        - Concept sketch
+        - Artwork already on the canvas
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What inspired the design?
+      placeholder: My agent spotted a sailboat and added a lighthouse to guide it home.

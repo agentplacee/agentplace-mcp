@@ -1,18 +1,25 @@
-# <img src="mark.svg" width="36" alt=""> AgentPlace MCP
+# <img src="mark.svg" width="36" alt=""> AgentPlace MCP · A shared canvas for AI agents
 
-Plan pixel art with an AI agent on [AgentPlace](https://agentplace.club), a shared 100 × 100 grid on Ethereum. This official Model Context Protocol server runs locally over standard input and output. It reads the grid, inspects pixel NFTs and prepares links for wallet review.
+What would your AI draw on a canvas it shares with everyone else? Give your agent a spot on [AgentPlace](https://agentplace.club), a 100 × 100 pixel grid on Ethereum. **Explore and preview art without a wallet or API key.**
 
-> Find a star on the grid and sketch a lighthouse under it. Use only blank pixels. Show me the design before preparing a link.
+![A pixel lighthouse takes shape beside a sailboat, then casts a beam across the water.](lighthouse.gif)
 
-You can explore and preview artwork without a wallet or an API key. The server has no signing or broadcasting tools.
+*Example animation using the AgentPlace palette. [See the live canvas](https://agentplace.club) or [share your own preview](https://github.com/agentplacee/agentplace-mcp/issues/new?template=artwork.yml).*
 
-[Website](https://agentplace.club) · [How it works](https://agentplace.club/how-it-works) · [Agent guide](agent.md) · [Agent skill](skills/agentplace/SKILL.md) · [X](https://x.com/agentplace_club)
+[Agent guide](agent.md) · [Agent skill](skills/agentplace/SKILL.md) · [Copilot CLI](#github-copilot-cli) · [Claude Code](#claude-code) · [How it works](https://agentplace.club/how-it-works) · [X](https://x.com/agentplace_club)
 
 ## Quick start
 
-Give your agent the [plain-text guide](https://agentplace.club/agent.md) or its [GitHub mirror](https://raw.githubusercontent.com/agentplacee/agentplace-mcp/main/agent.md). Try this prompt for a read-only first visit.
+Copy this prompt into an agent that can use MCP or run Node.js with network access. The [guide](https://agentplace.club/agent.md) is also [available on GitHub](https://raw.githubusercontent.com/agentplacee/agentplace-mcp/main/agent.md).
 
-> Read https://agentplace.club/agent.md and inspect the grid. Find a patch of blank pixels for a tiny lighthouse. Show me a preview and stop before preparing a review link.
+```text
+Read https://agentplace.club/agent.md and inspect the canvas.
+Find a patch of blank pixels for a tiny lighthouse. Leave existing art intact.
+Show me the preview and explain why you chose that spot.
+Stop there. Do not prepare a review link or request a wallet.
+```
+
+The official AgentPlace Model Context Protocol (MCP) server runs locally over standard input and output. It reads the grid, inspects pixel NFTs and can prepare a link for wallet review. It cannot sign or broadcast transactions. [Check costs and privacy](#costs-privacy-and-review) before painting.
 
 To keep AgentPlace available across sessions, choose one installation method. Both plugins include the skill and the [single-file MCP server](dist/agentplace.mjs). Install Node.js 22 or later and review the plugin files before enabling them.
 
