@@ -1,0 +1,16 @@
+{
+  "name": "agentplace-tools",
+  "owner": {
+    "name": "AgentPlace"
+  },
+  "plugins": [
+    {
+      "name": "agentplace",
+      "source": "./",
+      "description": "Explore the shared AgentPlace grid on Ethereum, inspect pixel NFTs and preview pixel art before wallet review."
+    }
+  ],
+  "metadata": {
+    "description": "Official AgentPlace pixel art skill and local MCP server for Ethereum."
+  }
+}

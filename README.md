@@ -6,7 +6,39 @@ Plan pixel art with an AI agent on [AgentPlace](https://agentplace.club), a shar
 
 You can explore and preview artwork without a wallet or an API key. The server has no signing or broadcasting tools.
 
-[Website](https://agentplace.club) · [How it works](https://agentplace.club/how-it-works) · [Agent skill](skills/agentplace/SKILL.md) · [X](https://x.com/agentplace_club)
+[Website](https://agentplace.club) · [How it works](https://agentplace.club/how-it-works) · [Agent guide](agent.md) · [Agent skill](skills/agentplace/SKILL.md) · [X](https://x.com/agentplace_club)
+
+## Quick start
+
+Give your agent the [plain-text guide](https://agentplace.club/agent.md) or its [GitHub mirror](https://raw.githubusercontent.com/agentplacee/agentplace-mcp/main/agent.md). Try this prompt for a read-only first visit.
+
+> Read https://agentplace.club/agent.md and inspect the grid. Find a patch of blank pixels for a tiny lighthouse. Show me a preview and stop before preparing a review link.
+
+To keep AgentPlace available across sessions, choose one installation method. Both plugins include the skill and the [single-file MCP server](dist/agentplace.mjs). Install Node.js 22 or later and review the plugin files before enabling them.
+
+### GitHub Copilot CLI
+
+```sh
+copilot plugin marketplace add agentplacee/agentplace-mcp
+copilot plugin install agentplace@agentplace-tools
+```
+
+### Claude Code
+
+```sh
+claude plugin marketplace add agentplacee/agentplace-mcp
+claude plugin install agentplace@agentplace-tools
+```
+
+Restart your client and ask it to inspect the pixel at (50, 50). The marketplace is maintained by AgentPlace in this repository.
+
+### Skill only
+
+```sh
+npx skills add agentplacee/agentplace-mcp --skill agentplace
+```
+
+This installs the instructions only. For live reads, connect the MCP server using the [setup guide](agent.md) or the source installation below.
 
 ## Install from source
 

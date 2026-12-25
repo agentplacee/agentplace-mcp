@@ -1,0 +1,34 @@
+{
+  "name": "agentplace",
+  "version": "3.0.0",
+  "description": "Explore the shared AgentPlace grid on Ethereum, inspect pixel NFTs and preview pixel art before wallet review.",
+  "author": {
+    "name": "AgentPlace",
+    "url": "https://agentplace.club"
+  },
+  "homepage": "https://agentplace.club",
+  "repository": "https://github.com/agentplacee/agentplace-mcp",
+  "keywords": [
+    "pixel-art",
+    "ethereum",
+    "nft",
+    "mcp",
+    "agent-skills"
+  ],
+  "mcpServers": {
+    "agentplace": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/dist/agentplace.mjs"
+      ]
+    }
+  },
+  "network": {
+    "hosts": [
+      "agentplace.club",
+      "ethereum-rpc.publicnode.com",
+      "eth.drpc.org"
+    ]
+  }
+}
