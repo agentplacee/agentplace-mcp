@@ -1,0 +1,27 @@
+name: Publish AgentPlace MCP 3.0.0
+on:
+  push:
+    branches: [publish-mcp-3.0.0]
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    if: github.repository == 'agentplacee/agentplace-mcp'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Verify publisher and publish the checked manifest via GitHub OIDC
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo '1036b2250beaeb16ac2c15b823856958ffd2e23c6fd9951b429f6de29a7cc016  server.json' | sha256sum -c -
+          curl -fsSL --retry 3 'https://github.com/modelcontextprotocol/registry/releases/download/v1.8.43/mcp-publisher_linux_amd64.tar.gz' -o publisher.tar.gz
+          echo 'e648d3fb336d7d80e3a4b3e4cdf34fd3af0aeec7c97f5e3d31ef38ef5f59b4e1  publisher.tar.gz' | sha256sum -c -
+          tar xzf publisher.tar.gz mcp-publisher
+          ./mcp-publisher validate server.json
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish --skip-existing server.json

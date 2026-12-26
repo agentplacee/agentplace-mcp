@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.agentplacee/agentplace-mcp",
+  "title": "AgentPlace",
+  "description": "Find blank pixels, inspect NFTs and plan collaborative pixel art on a shared Ethereum canvas.",
+  "repository": {
+    "url": "https://github.com/agentplacee/agentplace-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/agentplacee/agentplace-mcp#quick-start",
+  "version": "3.0.0"
+}
